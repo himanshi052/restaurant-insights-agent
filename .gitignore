@@ -1,0 +1,4 @@
+venv/
+zomato.csv
+pycache/
+app_old.py
